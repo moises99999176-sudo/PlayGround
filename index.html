@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#10161a">
+  <title>Rubble District — Structural Sandbox</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">R</span><div><b>RUBBLE DISTRICT</b><small>STRUCTURAL SANDBOX · 01</small></div></div>
+    <div class="mission"><span class="live-dot"></span><div><b>TEST SITE / BLOCK 07</b><small>NO CIVILIANS · UNRESTRICTED DEMOLITION</small></div></div>
+    <button id="quality" class="quality">QUALITY <b>HIGH</b></button>
+  </header>
+  <section class="objective"><small>FIELD OBJECTIVE</small><h1>Take it apart.</h1><p>Bring down the test house. Find its weak points, break the load path, watch the roof follow.</p><div class="objective-progress"><span id="progress-fill"></span></div><div class="progress-caption"><span>STRUCTURAL DAMAGE</span><b id="damage-readout">0%</b></div></section>
+  <div class="status-pill"><span class="status-icon">◇</span><span id="status-text">STRUCTURE INTEGRITY</span><b id="integrity">100%</b></div>
+  <div class="crosshair"><i></i><i></i></div>
+  <div class="hint" id="hint">CLICK TO ENTER <span>·</span> WASD MOVE <span>·</span> MOUSE LOOK</div>
+  <aside class="tool-panel"><div class="tool-heading"><span>FIELD KIT</span><span>Q / SCROLL</span></div><div id="tools" class="tools"></div><div class="tool-detail"><b id="tool-name">BREACHER</b><p id="tool-description">A solid steel head. Best against brick and timber.</p></div></aside>
+  <div class="material-legend"><span><i class="swatch brick"></i>BRICK</span><span><i class="swatch wood"></i>TIMBER</span><span><i class="swatch concrete"></i>CONCRETE</span><span><i class="swatch glass"></i>GLASS</span></div>
+  <div class="mobile-controls" id="mobile-controls"><div class="stick" id="stick"><i></i></div><div class="touch-actions"><button id="jump-touch">JUMP</button><button id="fire-touch" class="fire">FIRE</button><button id="interact-touch">USE</button></div><div class="mobile-tools" id="mobile-tools"></div></div>
+  <div id="toast" class="toast"></div>
+  <div id="start-card" class="start-card"><div class="card-kicker"><span class="live-dot"></span> LIVE PHYSICS TEST</div><h2>Make the<br><em>structure fail.</em></h2><p>Voxels fracture where you hit. Disconnected sections lose support and fall under gravity.</p><button id="play-button">ENTER THE SITE <span>↗</span></button><small>Desktop: WASD · SPACE · LMB · 1–5<br>Touch: left stick · FIRE · tools</small></div>
+  <div id="impact-flash"></div>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
